@@ -22,8 +22,21 @@
               "icon": "lucide-file",
               "title": "Home"
             }
+          },
+          {
+            "id": "244e9ebc8128af69",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Screenshot 2026-10-16 170953.png"
+              },
+              "icon": "lucide-image",
+              "title": "Screenshot 2026-10-16 170953"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -250,7 +263,7 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "244e9ebc8128af69",
   "lastOpenFiles": [
     "Projects/Home Lab/Home Lab Design.md",
     "Dashboard/Home.md",
